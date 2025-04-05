@@ -49,8 +49,11 @@ This small examples saves the state of four buttons - each button controlling th
 
 ### Boss Fight - Ancient Obelisk
 
+Something Ancient rises from the depths. use mounted laser rifles to fight an overgrown Void Turret that utilizes three attacks - a powerful laser blast, a mortar shower and summoning skeletal minions. The boss implements a Finite State Machine to drive relatively complex behavior.
+
 ### The BoneRooms - procedurally generated maze
 
+A twisting, ever growing collection of rooms at the deepest basement of the Void. The BoneRooms Pieces together a level from pre-defined sections to create an ever-changing map. While prefab-based lighting is theoretically possible I haven't managed to get it working - watch this space
 
 ## Utilities
 
