@@ -1,21 +1,26 @@
 # Examples
 
-These examples have been used as both an example of how the framework can be used and as a a method to function test integration - as such the systems used in these examples are the ones that are the most functional and practical
+These examples serve both as demonstrations of the framework’s capabilities and as functional tests for integration. As a result, they showcase the most developed, practical, and reliable systems.
 
-Warning: programmer art ahead.
+**Warning: programmer art ahead.**
 
 ## Scripted Weapons
 
 ### Laser Rifle
 
+The laser rifle is a LuaGun that overrides standard Gun behaviour. It makes use of `API_Physics.BL_Raycast `and a line renderer to emulate a laser.
+Heat builds up with use and is displayed on a side panel. If the rifle overheats, it must cool down before it can be fired again.
+
 ### Plasma Gun
 
-### Ak-X with
+### Ak-X with ammo counter and fire selection
 
 
 ## Movement Skills
 
 ### Spiderman webs
+
+Allows the player to shoot webs that form a ConfigurableJoint between their hand and the point of impact, simulating a rope. If the web attaches to a non-kinematic Rigidbody, the player can either pull it, or be pulled by it depending on the relative mass.
 
 ### Jetpack
 
@@ -23,12 +28,14 @@ Modeled after _Abiotic Factor_ (10/10 - check it out) this jetpack will build up
 
 ### Teleportation
 
-Modeled after _Vertigo 2_ 
+Modeled after _Vertigo 2_ this teleporter calculates an arc that runs through the players hand and an offset point. This allows the player to teleport to the top of small obstructions.
 
 
 ## File Access
 
 ### Game-state save and load 
+
+This small examples saves the state of four buttons - each button controlling the color of a small light. This could easily be built into a level unlock system for a campaign or similar. See the Security page for details on safe file access.
 
 ## Map tools 
 
