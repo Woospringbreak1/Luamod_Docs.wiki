@@ -13,7 +13,7 @@ Heat builds up with use and is displayed on a side panel. If the rifle overheats
 
 ### Plasma Gun
 
-The Plasma Gun fires LuaBehaviour-based plasma projectiles. Each projectile uses both collision detection and a backward-facing raycast to achieve significantly more reliable impact detection compared to SLZ’s RigidBodyProjectile class.
+The Plasma Gun fires LuaBehaviour-based plasma projectiles. Each projectile uses both collision detection and a backward-facing raycast to achieve significantly more reliable impact detection compared to SLZ’s `RigidBodyProjectile` class.
 
 ### Ak-X with ammo counter and fire selection
 
