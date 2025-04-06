@@ -3,7 +3,7 @@
 ## Generic functions
 Unity makes use of generic functions in the GetComponent family of functions. This poses problems when attempting to use these functions from the Lua environment. The untyped equivalent of these functions return UnityEngine.Component variables that must be cast into the correct type, which is also not possible in Lua. 
 
-The framework works around this issue by introducing a set of helper functions in API_GameObject. These functions use reflection to create a typed version of generic functions at runtime, before bundling the resulting component in a DynValue to pass back to Lua.
+The framework works around this issue by introducing a set of helper functions in `API_GameObject`. These functions use reflection to create a typed version of generic functions at runtime, before bundling the resulting component in a DynValue to pass back to Lua.
 
 As a result, the following functions must be used:
 ```
