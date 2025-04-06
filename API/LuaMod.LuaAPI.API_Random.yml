@@ -1,0 +1,206 @@
+### YamlMime:ManagedReference
+items:
+- uid: LuaMod.LuaAPI.API_Random
+  commentId: T:LuaMod.LuaAPI.API_Random
+  id: API_Random
+  parent: LuaMod.LuaAPI
+  children:
+  - LuaMod.LuaAPI.API_Random.BL_RandomRange(System.Single,System.Single)
+  - LuaMod.LuaAPI.API_Random.BL_onUnitSphere
+  - LuaMod.LuaAPI.API_Random.Instance
+  langs:
+  - csharp
+  - vb
+  name: API_Random
+  nameWithType: API_Random
+  fullName: LuaMod.LuaAPI.API_Random
+  type: Class
+  source:
+    remote:
+      path: LuaMod/LuaAPI/API_Random.cs
+      branch: main
+      repo: https://github.com/Woospringbreak1/BL_LuaMod.git
+    id: API_Random
+    path: LuaMod/LuaAPI/API_Random.cs
+    startLine: 11
+  assemblies:
+  - LuaMod
+  namespace: LuaMod.LuaAPI
+  syntax:
+    content: public class API_Random
+    content.vb: Public Class API_Random
+  inheritance:
+  - System.Object
+- uid: LuaMod.LuaAPI.API_Random.Instance
+  commentId: F:LuaMod.LuaAPI.API_Random.Instance
+  id: Instance
+  parent: LuaMod.LuaAPI.API_Random
+  langs:
+  - csharp
+  - vb
+  name: Instance
+  nameWithType: API_Random.Instance
+  fullName: LuaMod.LuaAPI.API_Random.Instance
+  type: Field
+  source:
+    remote:
+      path: LuaMod/LuaAPI/API_Random.cs
+      branch: main
+      repo: https://github.com/Woospringbreak1/BL_LuaMod.git
+    id: Instance
+    path: LuaMod/LuaAPI/API_Random.cs
+    startLine: 13
+  assemblies:
+  - LuaMod
+  namespace: LuaMod.LuaAPI
+  syntax:
+    content: public static readonly API_Random Instance
+    return:
+      type: LuaMod.LuaAPI.API_Random
+    content.vb: Public Shared ReadOnly Instance As API_Random
+- uid: LuaMod.LuaAPI.API_Random.BL_onUnitSphere
+  commentId: M:LuaMod.LuaAPI.API_Random.BL_onUnitSphere
+  id: BL_onUnitSphere
+  parent: LuaMod.LuaAPI.API_Random
+  langs:
+  - csharp
+  - vb
+  name: BL_onUnitSphere()
+  nameWithType: API_Random.BL_onUnitSphere()
+  fullName: LuaMod.LuaAPI.API_Random.BL_onUnitSphere()
+  type: Method
+  source:
+    remote:
+      path: LuaMod/LuaAPI/API_Random.cs
+      branch: main
+      repo: https://github.com/Woospringbreak1/BL_LuaMod.git
+    id: BL_onUnitSphere
+    path: LuaMod/LuaAPI/API_Random.cs
+    startLine: 15
+  assemblies:
+  - LuaMod
+  namespace: LuaMod.LuaAPI
+  syntax:
+    content: public Vector3 BL_onUnitSphere()
+    return:
+      type: UnityEngine.Vector3
+    content.vb: Public Function BL_onUnitSphere() As Vector3
+  overload: LuaMod.LuaAPI.API_Random.BL_onUnitSphere*
+- uid: LuaMod.LuaAPI.API_Random.BL_RandomRange(System.Single,System.Single)
+  commentId: M:LuaMod.LuaAPI.API_Random.BL_RandomRange(System.Single,System.Single)
+  id: BL_RandomRange(System.Single,System.Single)
+  parent: LuaMod.LuaAPI.API_Random
+  langs:
+  - csharp
+  - vb
+  name: BL_RandomRange(float, float)
+  nameWithType: API_Random.BL_RandomRange(float, float)
+  fullName: LuaMod.LuaAPI.API_Random.BL_RandomRange(float, float)
+  type: Method
+  source:
+    remote:
+      path: LuaMod/LuaAPI/API_Random.cs
+      branch: main
+      repo: https://github.com/Woospringbreak1/BL_LuaMod.git
+    id: BL_RandomRange
+    path: LuaMod/LuaAPI/API_Random.cs
+    startLine: 19
+  assemblies:
+  - LuaMod
+  namespace: LuaMod.LuaAPI
+  syntax:
+    content: public float BL_RandomRange(float min, float max)
+    parameters:
+    - id: min
+      type: System.Single
+    - id: max
+      type: System.Single
+    return:
+      type: System.Single
+    content.vb: Public Function BL_RandomRange(min As Single, max As Single) As Single
+  overload: LuaMod.LuaAPI.API_Random.BL_RandomRange*
+  nameWithType.vb: API_Random.BL_RandomRange(Single, Single)
+  fullName.vb: LuaMod.LuaAPI.API_Random.BL_RandomRange(Single, Single)
+  name.vb: BL_RandomRange(Single, Single)
+references:
+- uid: LuaMod.LuaAPI
+  commentId: N:LuaMod.LuaAPI
+  href: LuaMod.html
+  name: LuaMod.LuaAPI
+  nameWithType: LuaMod.LuaAPI
+  fullName: LuaMod.LuaAPI
+  spec.csharp:
+  - uid: LuaMod
+    name: LuaMod
+    href: LuaMod.html
+  - name: .
+  - uid: LuaMod.LuaAPI
+    name: LuaAPI
+    href: LuaMod.LuaAPI.html
+  spec.vb:
+  - uid: LuaMod
+    name: LuaMod
+    href: LuaMod.html
+  - name: .
+  - uid: LuaMod.LuaAPI
+    name: LuaAPI
+    href: LuaMod.LuaAPI.html
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: LuaMod.LuaAPI.API_Random
+  commentId: T:LuaMod.LuaAPI.API_Random
+  parent: LuaMod.LuaAPI
+  href: LuaMod.LuaAPI.API_Random.html
+  name: API_Random
+  nameWithType: API_Random
+  fullName: LuaMod.LuaAPI.API_Random
+- uid: LuaMod.LuaAPI.API_Random.BL_onUnitSphere*
+  commentId: Overload:LuaMod.LuaAPI.API_Random.BL_onUnitSphere
+  href: LuaMod.LuaAPI.API_Random.html#LuaMod_LuaAPI_API_Random_BL_onUnitSphere
+  name: BL_onUnitSphere
+  nameWithType: API_Random.BL_onUnitSphere
+  fullName: LuaMod.LuaAPI.API_Random.BL_onUnitSphere
+- uid: UnityEngine.Vector3
+  commentId: T:UnityEngine.Vector3
+  parent: UnityEngine
+  isExternal: true
+  name: Vector3
+  nameWithType: Vector3
+  fullName: UnityEngine.Vector3
+- uid: UnityEngine
+  commentId: N:UnityEngine
+  isExternal: true
+  name: UnityEngine
+  nameWithType: UnityEngine
+  fullName: UnityEngine
+- uid: LuaMod.LuaAPI.API_Random.BL_RandomRange*
+  commentId: Overload:LuaMod.LuaAPI.API_Random.BL_RandomRange
+  href: LuaMod.LuaAPI.API_Random.html#LuaMod_LuaAPI_API_Random_BL_RandomRange_System_Single_System_Single_
+  name: BL_RandomRange
+  nameWithType: API_Random.BL_RandomRange
+  fullName: LuaMod.LuaAPI.API_Random.BL_RandomRange
+- uid: System.Single
+  commentId: T:System.Single
+  parent: System
+  isExternal: true
+  name: float
+  nameWithType: float
+  fullName: float
+  nameWithType.vb: Single
+  fullName.vb: Single
+  name.vb: Single
