@@ -19,7 +19,7 @@ public DynValue BL_AddComponent(GameObject obj, string CompType)
 ```
 ## UnityEngine.Object validity
 
-In some circumstances (deletion/scene loading), a reference to a UnityEngine.Object (i.e, GameObject or Component) can be checked against `nil` in the Lua Enviroment but when accessed generate a Null Reference Exception - this is due to an overload of the equality operator `==` in C# which checks UnityEngine.Objects for an invalid state. This overload does not exist in Lua. To work around this a function `API_Utils.CheckValid(UnityEngine.Object)`, also shortened to `CheckValid()` has been provided. 
+In some circumstances (deletion/scene loading), a reference to a `UnityEngine.Object` (i.e, `GameObject` or `Component`) can be checked against `nil` in the Lua Enviroment but when accessed generate a `Null Reference Exception` - this is due to an overload of the equality operator `==` in C# which checks `UnityEngine.Objects` for an invalid state. This overload does not exist in Lua. To work around this a function `API_Utils.CheckValid(UnityEngine.Object)`, also shortened to `CheckValid()` has been provided. 
 
 ## Type Registration
 Types to be used within Lua must be registered via `UserData.RegisterType<>();` for security reasons, this has not been automated. Due to this, it is possible that some important classes have been inadvertently missed, which will result in that functionality not being available in Lua. If you run into this, please raise a bug report. Some classes have been deliberately excluded, primarily those that allow access to the file system, graphics hardware or anything that gives access to details of the users system. Please see the Security for a list.
