@@ -17,6 +17,9 @@ The Plasma Gun fires LuaBehaviour-based plasma projectiles. Each projectile uses
 
 ### Ak-X with ammo counter and fire selection
 
+### Auto-turret
+
+this turret uses `ConfigurableJoints` and an attached `LuaGun`to create a powerful defense turret.
 
 ## Movement Skills
 
@@ -37,7 +40,7 @@ Modeled after _Vertigo 2_ this teleporter calculates an arc that runs through th
 
 ### Game-state save and load 
 
-This small examples saves the state of four buttons - each button controlling the color of a small light. This could easily be built into a level unlock system for a campaign or similar. See the Security page for details on safe file access.
+This small examples saves the state of four buttons - each button controlling the color of a small light. This could easily be built into a level unlock system for a campaign or similar. This also serves as an example of how to integrate the circuit system into Lua. See the Security page for details on safe file access.
 
 ## Map tools 
 
