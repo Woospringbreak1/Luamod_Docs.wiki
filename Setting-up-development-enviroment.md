@@ -12,6 +12,7 @@ Download the latest release of the framework. Inside the ZIP file, copy the cont
 All Lua development was done using Visual Studio Code - a free editor from Microsoft, making use of the Lua Language Server extension developed by X
 
 https://code.visualstudio.com/
+
 https://luals.github.io/
 
 ## Visual Studio  
