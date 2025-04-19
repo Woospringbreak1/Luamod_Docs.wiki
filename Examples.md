@@ -50,8 +50,20 @@ Something Ancient rises from the depths. use mounted laser rifles to fight an ov
 
 ### The BoneRooms - procedurally generated maze
 
-A twisting, ever growing collection of rooms at the deepest basement of the Void. The BoneRooms Pieces together a level from pre-defined sections to create an ever-changing map. While prefab-based lighting is theoretically possible I haven't managed to get it working - watch this space
+A twisting, ever growing collection of rooms at the deepest basement of the Void. The BoneRooms Pieces together a level from pre-defined sections to create an ever-changing map. While prefab-based lighting is theoretically possible I haven't managed to get it working - so it currently make uses of dynamic lights
 
 ## Utilities
 
-### LuaResources 
+### LuaResources
+
+The LuaResources class makes up for the inability to assign references and variale to LuaBehaviours in the unity editor. 
+LuaResources functions as a dictionary that can be assigned to in the editor and stores the following types with `string` keys:
+
+```
+string
+float
+bool
+UnityEngine.Object
+```
+ 
+![image](https://github.com/user-attachments/assets/d812b5f3-1520-46c6-bd3e-1aa5684874d9)
