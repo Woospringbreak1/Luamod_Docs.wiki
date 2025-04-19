@@ -25,8 +25,8 @@ Copy the contents of the Bonelab folder (Mods) into your Bonelab install folder 
 This will install the following code mods:
 
 * Lua Modding Framework and sample scripts
-* BoneLib
-* FieldInjector
+* [BoneLib, by Gnonme](https://thunderstore.io/c/bonelab/p/gnonme/BoneLib/)
+* [FieldInjector, by WNP78](https://thunderstore.io/c/bonelab/p/WNP78/FieldInjector/)
 
 ## LUA IDE
 All Lua development was done using Visual Studio Code - a free editor from Microsoft, making use of the Lua Language Server extension developed by Sumneko
