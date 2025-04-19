@@ -14,13 +14,13 @@ Heat builds up with use and is displayed on a side panel. If the rifle overheats
 ### Plasma Gun
 
 The Plasma Gun fires LuaBehaviour-based plasma projectiles. Each projectile uses both collision detection and a backward-facing raycast to achieve significantly more reliable impact detection compared to SLZ’s `RigidBodyProjectile` class.
-
+![](https://github.com/Woospringbreak1/Luamod_Docs/blob/main/docs/PlasmaCannon.gif)
 ## Movement Skills
 
 ### Spiderman webs
 
 Allows the player to shoot webs that form a ConfigurableJoint between their hand and the point of impact, simulating a rope. If the web attaches to a non-kinematic Rigidbody, the player can either pull it, or be pulled by it depending on the relative mass.
-
+![](https://github.com/Woospringbreak1/Luamod_Docs/blob/main/docs/SpiderMan1.gif)
 ### Jetpack
 
 Modeled after _Abiotic Factor_ (10/10 - check it out) this jetpack will build up heat over time. An indicator on your avatars left arm will show the level of heat build up
@@ -35,6 +35,7 @@ Modeled after _Vertigo 2_ this teleporter calculates an arc that runs through th
 ### Game-state save and load 
 
 This small examples saves the state of four buttons - each button controlling the color of a small light. This could easily be built into a level unlock system for a campaign or similar. This also serves as an example of how to integrate the circuit system into Lua and how to trigger Lua functions using ULTEvents. See the Security page for details on safe file access.
+![15bbae098c2b79ccd0f3520fd776a7e3](https://github.com/user-attachments/assets/2ce9a262-9347-41bd-b83a-a14d927fcb9d)
 
 ## In-depth examples
 
@@ -64,3 +65,8 @@ UnityEngine.Object
 ```
  
 ![image](https://github.com/user-attachments/assets/d812b5f3-1520-46c6-bd3e-1aa5684874d9)
+
+### Lua BoneMenu
+BoneMenus can be defined through Lua code. This is used to enable and disable the movement skill scripts
+![0ca5559185daa384654f2258f77e5716](https://github.com/user-attachments/assets/27d702c4-a744-41b8-907d-4ff181c5f088)
+
