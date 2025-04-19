@@ -16,7 +16,7 @@ See [Security](https://github.com/Woospringbreak1/Luamod_Docs/wiki/Security) for
 
 ## License
 
-The Bonelab Lua modding framework is released under [License Name]. It is built on top of intellectual property owned by Stress Level Zero (SLZ), and nothing in this license is intended to affect or limit SLZ’s rights.
+The Bonelab Lua modding framework is released under GNU GPLv3. It is built on top of intellectual property owned by Stress Level Zero (SLZ), and nothing in this license is intended to affect or limit SLZ’s rights.
 
 ## Contributions
 
