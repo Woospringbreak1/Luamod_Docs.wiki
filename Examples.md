@@ -24,7 +24,7 @@ Allows the player to shoot webs that form a ConfigurableJoint between their hand
 ### Jetpack
 
 Modeled after _Abiotic Factor_ (10/10 - check it out) this jetpack will build up heat over time. An indicator on your avatars left arm will show the level of heat build up
-
+![](https://github.com/Woospringbreak1/Luamod_Docs/blob/main/docs/Jetpack.gif)
 ### Teleportation
 
 Modeled after _Vertigo 2_ this teleporter calculates an arc that runs through the players hand and an offset point. This allows the player to teleport to the top of small obstructions.
