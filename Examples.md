@@ -15,12 +15,6 @@ Heat builds up with use and is displayed on a side panel. If the rifle overheats
 
 The Plasma Gun fires LuaBehaviour-based plasma projectiles. Each projectile uses both collision detection and a backward-facing raycast to achieve significantly more reliable impact detection compared to SLZ’s `RigidBodyProjectile` class.
 
-### Ak-X with ammo counter and fire selection
-
-### Auto-turret
-
-this turret uses `ConfigurableJoints` and an attached `LuaGun`to create a powerful defense turret.
-
 ## Movement Skills
 
 ### Spiderman webs
