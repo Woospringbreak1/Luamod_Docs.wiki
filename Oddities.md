@@ -41,12 +41,23 @@ function ToLuaTable(wrapper)
     return t
 end
 ```
+Several functions are provided to manipulate C#-side arrays. These are **not** an elegant solution, so will be replaced in future.
+For security, these functions are restricted to types registered with Moonsharp
+```
+API_Utils:
+
+public static DynValue BL_GetArrayElement(object target, string fieldName, int index)
+public static void BL_AppendToArray(object target, string fieldName, object value)
+public static void BL_SetArrayElement(object target, string fieldName, int index, object value)
+```
+
+
 ## Bugs 
 Several unity functions involving the allocation of arrays have bugs that will result in memory access violations and a Crash to Desktop. these functions have been blocked from being used by the Lua environment
 
 those identified so far are:
 
 ```
-LineRenderer.GetPositions(0
+LineRenderer.GetPositions()
 ParticleSystem.GetParticles()
 ```
