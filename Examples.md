@@ -56,7 +56,7 @@ A twisting, ever growing collection of rooms at the deepest basement of the Void
 
 ### LuaResources
 
-The LuaResources class makes up for the inability to assign references and variale to LuaBehaviours in the unity editor. 
+The LuaResources class makes up for the inability to assign references and variables to LuaBehaviours in the unity editor. 
 LuaResources functions as a dictionary that can be assigned to in the editor and stores the following types with `string` keys:
 
 ```
