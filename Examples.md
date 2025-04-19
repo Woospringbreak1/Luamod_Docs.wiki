@@ -10,7 +10,7 @@ These examples serve both as demonstrations of the framework’s capabilities an
 
 The laser rifle is a LuaGun that overrides standard Gun behaviour. It makes use of `API_Physics.BL_Raycast `and a line renderer to emulate a laser.
 Heat builds up with use and is displayed on a side panel. If the rifle overheats, it must cool down before it can be fired again.
-
+![](https://github.com/Woospringbreak1/Luamod_Docs/blob/main/docs/LaserCannon.gif)
 ### Plasma Gun
 
 The Plasma Gun fires LuaBehaviour-based plasma projectiles. Each projectile uses both collision detection and a backward-facing raycast to achieve significantly more reliable impact detection compared to SLZ’s `RigidBodyProjectile` class.
