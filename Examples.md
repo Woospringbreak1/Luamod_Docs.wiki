@@ -20,6 +20,7 @@ The Plasma Gun fires LuaBehaviour-based plasma projectiles. Each projectile uses
 ### Spiderman webs
 
 Allows the player to shoot webs that form a ConfigurableJoint between their hand and the point of impact, simulating a rope. If the web attaches to a non-kinematic Rigidbody, the player can either pull it, or be pulled by it depending on the relative mass.
+
 ![](https://github.com/Woospringbreak1/Luamod_Docs/blob/main/docs/SpiderMan1.gif)
 ### Jetpack
 
