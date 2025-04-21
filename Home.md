@@ -17,7 +17,7 @@ Download the source .zip from the [repo](https://github.com/Woospringbreak1/BL_L
 ![image](https://github.com/user-attachments/assets/de30c26f-b01d-4a7c-a3a7-f90b432823ba)
 
 
-Copy the contents of the Bonelab folder into your Bonelab install folder (with BONELAB_Oculus_Windows64.exe for Occulus or BONELAB_Steam_Windows64.exe for Steam)
+Copy the contents of the "Bonelab Install Directory" folder into your Bonelab install folder (with BONELAB_Oculus_Windows64.exe for Occulus or BONELAB_Steam_Windows64.exe for Steam)
 
 This will install the following code mods:
 
