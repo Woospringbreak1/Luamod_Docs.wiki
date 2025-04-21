@@ -12,13 +12,18 @@ Download and install [MelonLoader v0.7](https://melonwiki.xyz/#/?id=automated-in
 
 Run bonelab, get to the menu then quit
 
-Copy the contents of the Bonelab folder (Mods) into your Bonelab install folder (with BONELAB_Oculus_Windows64.exe for Occulus or BONELAB_Steam_Windows64.exe for Steam)
+Download the source .zip from the [repo](https://github.com/Woospringbreak1/BL_LuaMod/tree/main)
+
+![image](https://github.com/user-attachments/assets/de30c26f-b01d-4a7c-a3a7-f90b432823ba)
+
+
+Copy the contents of the Bonelab folder into your Bonelab install folder (with BONELAB_Oculus_Windows64.exe for Occulus or BONELAB_Steam_Windows64.exe for Steam)
 
 This will install the following code mods:
 
-    Lua Modding Framework and sample scripts
-    [BoneLib, by Gnonme](https://thunderstore.io/c/bonelab/p/gnonme/BoneLib/)
-    [FieldInjector, by WNP78](https://thunderstore.io/c/bonelab/p/WNP78/FieldInjector/)
+* Lua Modding Framework and sample scripts
+* [BoneLib, by Gnonme](https://thunderstore.io/c/bonelab/p/gnonme/BoneLib/)
+* [FieldInjector, by WNP78](https://thunderstore.io/c/bonelab/p/WNP78/FieldInjector/)
 
 ## Usage
 See the [Examples](https://github.com/Woospringbreak1/Luamod_Docs/wiki/Examples) page for practical usage demonstrations.
