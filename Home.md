@@ -7,6 +7,19 @@ The framework is designed with a minimalist approach — providing direct access
 
 Embedded Lua code can be included in Pallets distributed via Mod.io, enabling seamless integration of complex logic. 
 
+## Installation
+Download and install [MelonLoader v0.7](https://melonwiki.xyz/#/?id=automated-installation) into BONELAB
+
+Run bonelab, get to the menu then quit
+
+Copy the contents of the Bonelab folder (Mods) into your Bonelab install folder (with BONELAB_Oculus_Windows64.exe for Occulus or BONELAB_Steam_Windows64.exe for Steam)
+
+This will install the following code mods:
+
+    Lua Modding Framework and sample scripts
+    [BoneLib, by Gnonme](https://thunderstore.io/c/bonelab/p/gnonme/BoneLib/)
+    [FieldInjector, by WNP78](https://thunderstore.io/c/bonelab/p/WNP78/FieldInjector/)
+
 ## Usage
 See the [Examples](https://github.com/Woospringbreak1/Luamod_Docs/wiki/Examples) page for practical usage demonstrations.
 
