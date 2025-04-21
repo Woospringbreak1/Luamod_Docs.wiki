@@ -7,26 +7,14 @@ Follow these instructions to install the SDK
 https://github.com/notnotnotswipez/Marrow-ExtendedSDK-MAINTAINED
 
 Download the source .zip from the [repo](https://github.com/Woospringbreak1/BL_LuaMod/tree/main)
+
 Inside the ZIP file, copy the contents of the "Unity Project" folder into your Unity project Assets folder.
 
 This will create two new folders:
 * Assets/LuaMod/ (this contains the C# script files)
 * Assets/LuaMod test content/ (this contains examples)
 
-
-## BONELAB
-Download and install [MelonLoader v0.7](https://melonwiki.xyz/#/?id=automated-installation) into BONELAB
-
-Run bonelab, get to the menu then quit
-
-Copy the contents of the Bonelab folder (Mods) into your Bonelab install folder (with BONELAB_Oculus_Windows64.exe for Occulus or BONELAB_Steam_Windows64.exe for Steam)
-
-
-This will install the following code mods:
-
-* Lua Modding Framework and sample scripts
-* [BoneLib, by Gnonme](https://thunderstore.io/c/bonelab/p/gnonme/BoneLib/)
-* [FieldInjector, by WNP78](https://thunderstore.io/c/bonelab/p/WNP78/FieldInjector/)
+These examples have been stripped of SLZ assets, so expect missing sounds and textures.
 
 ## LUA IDE
 All Lua development was done using Visual Studio Code - a free editor from Microsoft, making use of the Lua Language Server extension developed by Sumneko
