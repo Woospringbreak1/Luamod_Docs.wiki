@@ -28,6 +28,7 @@ Modeled after _Abiotic Factor_ (10/10 - check it out) this jetpack will build up
 ### Teleportation
 
 Modeled after _Vertigo 2_ this teleporter calculates an arc that runs through the players hand and an offset point. This allows the player to teleport to the top of small obstructions.
+![image](https://github.com/user-attachments/assets/b308ab53-0a4b-45ff-b080-588bf8e391a3)
 
 
 ## File Access
