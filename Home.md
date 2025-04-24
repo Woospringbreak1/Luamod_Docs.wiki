@@ -27,6 +27,7 @@ This will install the following code mods:
 
 ## Usage
 See the [Examples](https://github.com/Woospringbreak1/Luamod_Docs/wiki/Examples) page for practical usage demonstrations.
+See the [Basic Concepts](https://github.com/Woospringbreak1/Luamod_Docs/wiki/Basic-Concepts) page for information on the design of the framework
 
 ## Security
 See [Security](https://github.com/Woospringbreak1/Luamod_Docs/wiki/Security) for details on how the framework prevents malicious code
