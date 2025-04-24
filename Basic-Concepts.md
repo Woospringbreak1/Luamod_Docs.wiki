@@ -67,3 +67,16 @@ Access the script tags via the LuaBehaviour.ScriptTags property.
 
 
 # LuaResources
+
+The LuaResources class makes up for the inability to assign references and variables to LuaBehaviours in the unity editor. 
+LuaResources functions as a dictionary that can be assigned to in the editor and stores the following types with `string` keys:
+
+```
+string
+float
+bool
+UnityEngine.Object
+```
+
+
+![image](https://github.com/user-attachments/assets/bae89e40-e07a-4762-a563-8b8e22fff0ce)
