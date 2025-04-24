@@ -55,20 +55,6 @@ This small examples saves the state of four buttons - each button controlling th
 
 ## Utilities
 
-### LuaResources
-
-The LuaResources class makes up for the inability to assign references and variables to LuaBehaviours in the unity editor. 
-LuaResources functions as a dictionary that can be assigned to in the editor and stores the following types with `string` keys:
-
-```
-string
-float
-bool
-UnityEngine.Object
-```
- 
-![image](https://github.com/user-attachments/assets/d812b5f3-1520-46c6-bd3e-1aa5684874d9)
-
 ### Lua BoneMenu
 BoneMenus can be defined through Lua code. This is used to enable and disable the movement skill scripts
 ![0ca5559185daa384654f2258f77e5716](https://github.com/user-attachments/assets/27d702c4-a744-41b8-907d-4ff181c5f088)
