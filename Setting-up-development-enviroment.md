@@ -13,6 +13,7 @@ Inside the ZIP file, copy the contents of the "Unity Project" folder into your U
 This will create two new folders:
 * Assets/LuaMod/ (this contains the C# script files)
 * Assets/LuaMod test content/ (this contains examples)
+* Assets/LuaScripts/ (directory for embedded .lua.txt script TextAssets)
 
 These examples have been stripped of SLZ assets, so expect missing sounds and textures.
 
