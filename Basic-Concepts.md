@@ -65,6 +65,16 @@ Access the script tags via the `LuaBehaviour.ScriptTags` property.
 
 ![image](https://github.com/user-attachments/assets/667a4d10-ced9-469b-8aac-0af397ad92cd)
 
+## require()
+
+Lua scripts can be included using require(script) where script is either a string file path or a `TextAsset`
+
+`TextAssets` to be used as modules should be referenced in a `LuaResources` instance
+
+```
+local luaResources = API_GameObject.BL_GetComponent(BL_Host,"LuaResources")
+require(luaResources.GetObject("RequireExample.lua","TextAsset"))
+```
 
 # LuaResources
 
