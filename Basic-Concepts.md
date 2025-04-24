@@ -1,7 +1,7 @@
 # LuaBehaviour
-Every LuaBehaviour runs a single script file, referenced as a file path and/or a .lua.txt TextAsset. Each script runs in an isolated global namespace. 
+Every `LuaBehaviour` runs a single script file, referenced as a file path and/or a .lua.txt TextAsset. Each script runs in an isolated global namespace. 
 
-If a LuaBehaviour has both a file path and TextAsset reference, the file path will be loaded first and the FileAsset only loaded if this fails. This allows the use of drop-in files to override scripts, and greatly accelerates development by allowing reloading scripts without restarting Bonelab or recompiling pallet files.
+If a `LuaBehaviour` has both a file path and `TextAsset` reference, the file path will be loaded first and the `TextAsset` only loaded if this fails. This allows the use of drop-in files to override scripts, and greatly accelerates development by allowing reloading scripts without restarting Bonelab or recompiling pallet files.
 
 ![image](https://github.com/user-attachments/assets/fe9c9df6-4e59-4d85-8a75-7c042c428d39)
 
@@ -40,12 +40,12 @@ function OnTransformParentChanged()
 ## C# Interoperability
 
 With exceptions caused by bugs and interoperability issues, all accessible C# methods can be called and properties accessed as with C#. 
-A series of helper API classes, named API_x implement methods that bypass interoperability issues and add helpful functions. 
+A series of helper API classes, named `API_x` implement methods that bypass interoperability issues and add helpful functions. 
 
 
 ## Script-Script communication
 
-Script-Script communication and control can be performed by calling the following c# function on a LuaBehaviour Object 
+Script-Script communication and control can be performed by calling the following c# function on a `LuaBehaviour` Object 
 
 ```
 public bool CallFunction(string functionname, params DynValue[] args)
@@ -55,21 +55,21 @@ public void SetScriptVariable(string name, DynValue DyVar)
 
 Note that script functions can not be called directly as they not exposed to C#
 
-Scripts can also communicate using the event system defined in API_Events, which allows subscribing to and calling global events
+Scripts can also communicate using the event system defined in `API_Events`, which allows subscribing to and calling global events
 
 ## Script Tags
 
-the LuaBehaviour Script Tags is a List<string> that contains user-defined tags. These are can be set at compile time in the unity editor and be modified at runtime via Lua Code. These can be used to declare types, features and states.
+the LuaBehaviour Script Tags is a `List<string>` that contains user-defined tags. These are can be set at compile time in the unity editor and be modified at runtime via Lua Code. These can be used to declare types, features and states.
 
-Access the script tags via the LuaBehaviour.ScriptTags property.
+Access the script tags via the `LuaBehaviour.ScriptTags` property.
 
 ![image](https://github.com/user-attachments/assets/667a4d10-ced9-469b-8aac-0af397ad92cd)
 
 
 # LuaResources
 
-The LuaResources class makes up for the inability to assign references and variables to LuaBehaviours in the unity editor. 
-LuaResources functions as a dictionary that can be assigned to in the editor and stores the following types with `string` keys:
+The `LuaResources` class makes up for the inability to assign references and variables to `LuaBehaviours` in the unity editor. 
+`LuaResources` functions as a dictionary that can be assigned to in the editor and stores the following types with `string` keys:
 
 ```
 string
@@ -80,3 +80,14 @@ UnityEngine.Object
 
 
 ![image](https://github.com/user-attachments/assets/bae89e40-e07a-4762-a563-8b8e22fff0ce)
+
+
+# LuaGun
+
+`LuaGun` is a subclass of `LuaBehaviour`. It functions the same except it detects a SLZ class `Gun` and binds the following extra functions
+```
+function OnFire() - return true to fire a bullet as normal
+function TriggerPulled() - fires every frame the trigger is pulled.
+```
+
+The property `AttachedGun` allows access to the attached `Gun` instance
