@@ -1,7 +1,6 @@
 # BONELAB Lua Modding Framework - Pre-alpha Release 0.1
 
-BONELAB Lua Modding Framework is designed to make BoneLab modding faster, easier and more feature complete.
-the framework integrates [Moonsharp](https://www.moonsharp.org/), a mature LUA interpreter for C#.
+The BONELAB Lua Modding Framework is designed to make BoneLab modding faster, easier and more feature complete by allowing modders to write Lua scripts - these scripts allow for easy creation of complex logic. The framework integrates  [Moonsharp](https://www.moonsharp.org/), a mature Lua interpreter for C#
 
 The framework is designed with a minimalist approach — providing direct access to Unity and Bonelab, with only unsafe or potentially harmful classes excluded.
 
@@ -40,4 +39,4 @@ The Bonelab Lua modding framework is released under GNU GPLv3. It is built on to
 
 ## Contributions
 
-This codebase is in deep pre-alpha, with very little testing. The best way to contribute at present is to use the Framework, develop your own code and report bugs and issues encountered.
+This codebase is in deep pre-alpha, with little testing. The best way to contribute at present is to use the Framework, develop your own code and report bugs and issues encountered.
