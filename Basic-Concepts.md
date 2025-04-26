@@ -5,6 +5,7 @@ If a `LuaBehaviour` has both a file path and `TextAsset` reference, the file pat
 
 ![image](https://github.com/user-attachments/assets/fe9c9df6-4e59-4d85-8a75-7c042c428d39)
 
+Note: due to the way the Crate system caches objects, the map must be reloaded to see code changes  even if you spawn a crate using the spawn gun etc.
 
 ## Unity Magic Functions
 LuaBehaviour scripts automatically implement all of the unity Magic Methods. Just declare a function with the correct name (including parameters and capitalization) and the Lua Modding Framework will call it when the parent unity method is called.
