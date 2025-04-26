@@ -13,7 +13,10 @@ Something Ancient rises from the depths. use mounted laser rifles to fight an ov
 
 ### The BoneRooms - procedurally generated maze
 
-A twisting, ever growing collection of rooms at the deepest basement of the Void. The BoneRooms Pieces together a level from pre-defined sections to create an ever-changing map. While prefab-based lighting is theoretically possible I haven't managed to get it working - so it currently make uses of dynamic lights
+A twisting, ever growing collection of rooms at the deepest basement of the Void. The BoneRooms Pieces together a level from pre-defined sections to create an ever-changing map. 
+
+Note: the Bonerooms have quite a few visual bugs and the occasional room not generated. They will be getting a rewrite at some point.
+
 ![image](https://github.com/user-attachments/assets/5c6c84fc-c142-4fbf-a3fc-408f28928e1a)
 ![image](https://github.com/user-attachments/assets/53d4c819-57e6-4f77-9691-825e23776064)
 
