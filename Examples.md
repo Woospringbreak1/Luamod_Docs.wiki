@@ -4,6 +4,11 @@ These examples serve both as demonstrations of the framework’s capabilities an
 
 Subscribe to the example content on [Mod.io](https://mod.io/g/bonelab/m/lua-modding-framework-example-content#description)
 
+The .lua scripts for these examples are included alongside the code mod .dll in `[BONELAB Install Directory]/Mods/LuaMod/LuaScripts/Examples`
+
+  
+  
+
 **Warning: programmer art ahead.**
 
 ## In-depth examples
