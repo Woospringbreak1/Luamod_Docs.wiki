@@ -1,5 +1,6 @@
 # LuaBehaviour
-Every `LuaBehaviour` runs a single script file, referenced as a file path and/or a .lua.txt TextAsset. Each script runs in an isolated global namespace. 
+
+The `LuaBehaviour` class is the base for the Lua Modding Framework.  Every `LuaBehaviour` runs a single script file, referenced as a file path and/or a .lua.txt TextAsset. Each script runs in an isolated global namespace. 
 
 If a `LuaBehaviour` has both a file path and `TextAsset` reference, the file path will be loaded first and the `TextAsset` only loaded if this fails. This allows the use of drop-in files to override scripts, and greatly accelerates development by allowing reloading scripts without restarting Bonelab or recompiling pallet files.
 
