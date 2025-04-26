@@ -2,6 +2,8 @@
 
 These examples serve both as demonstrations of the framework’s capabilities and as functional tests for integration. As a result, they showcase the most developed, practical, and reliable systems.
 
+Subscribe to the example content on [Mod.io](https://mod.io/g/bonelab/m/lua-modding-framework-example-content#description)
+
 **Warning: programmer art ahead.**
 
 ## In-depth examples
